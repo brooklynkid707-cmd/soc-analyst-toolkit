@@ -1,3 +1,5 @@
+![SOC Analyst Toolkit](docs/images/cover.png)
+
 # SOC Analyst Toolkit (`soctk`)
 
 The tools and playbooks a Tier 1 / Tier 2 SOC analyst actually uses on shift: alert triage, phishing e-mail analysis, IOC extraction, incident timelines and report generation, plus the runbooks and templates that go with them.
